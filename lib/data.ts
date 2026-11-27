@@ -34,8 +34,7 @@ export const hero = {
 
 export const about = {
   intro:
-    "I bring 5+ years of experience across software engineering at Capgemini and peer-reviewed AI research to build data-intensive backends, ML platforms, MLOps workflows, and GenAI applications that move well beyond notebooks. Backed by a Master’s in Data Science, my approach is shaped by production realities: pipelines that don't drop records, models that ship behind evaluation gates, and GenAI that runs on a budget.
-",
+    "I bring 5+ years of experience across software engineering at Capgemini and peer-reviewed AI research to build data-intensive backends, ML platforms, MLOps workflows, and GenAI applications that move well beyond notebooks. Backed by a Master’s in Data Science, my approach is shaped by production realities: pipelines that don't drop records, models that ship behind evaluation gates, and GenAI that runs on a budget.",
   intersection: [
     {
       title: "Software Engineering",
@@ -63,50 +62,44 @@ export const about = {
 export const metrics = [
   {
     value: "~200 GB",
-    label: "Data Processed",
-    context: "Compressed, distributed Spark ingestion on AWS EMR",
+    label: "Daily Data Processed",
+    context: "Distributed PySpark healthcare pipelines on Databricks",
   },
   {
-    value: "~60%",
-    label: "Deployment Cycle Reduced",
-    context: "Airflow DAGs for retraining, evaluation gating, versioned CI/CD",
+    value: "60%",
+    label: "Deployment Time Cut",
+    context: "Automated Airflow retraining & CI/CD pipelines on AWS",
   },
   {
-    value: "30–40%",
-    label: "Manual Effort Cut",
-    context: "GPT-4/3.5 backend for document extraction & summarization",
+    value: "+50%",
+    label: "Platform Load Scaled",
+    context: "Rebuilt clinical ML platform for stable training & serving",
   },
   {
-    value: "35–50%",
-    label: "Inference Cost Reduced",
-    context: "Hybrid retrieval, caching, parallel agents in RAG pipeline",
+    value: "$6,000/yr",
+    label: "AWS Waste Eliminated",
+    context: "Resolved persistent SQS misconfiguration & log bloat ($500/mo)",
   },
   {
-    value: "30–40%",
-    label: "Factual Accuracy Gain",
-    context: "Agent validation loops + dense/sparse retrieval",
+    value: "2x",
+    label: "Promoted Within 1 Year",
+    context: "Top performer (2 consecutive quarters) for clinical AI & automation",
   },
   {
-    value: "90%",
+    value: "~90%",
     label: "Classification Accuracy",
-    context: "Federated learning with differential privacy on sensitive data",
+    context: "Federated learning with differential privacy on medical data",
   },
   {
     value: "1875",
     label: "LeetCode Rating",
     context: "Active problem-solving across DSA topics",
   },
-  {
-    value: "2 × 2",
-    label: "Promotions / Top Quarters",
-    context:
-      "Two promotions in two years; top performer two consecutive quarters",
-  },
 ];
 
 export const experience = [
   {
-    role: "Teaching and Research Assistant",
+    role: "Research Assistant",
     company: "Indian Institute of Information Technology Bhopal",
     location: "Bhopal, India",
     period: "Aug 2024 — May 2026",
@@ -115,14 +108,14 @@ export const experience = [
     points: [
       {
         title: "Privacy-Preserving Clinical AI ",
-        body: "Built a Federated Transfer Learning framework with Differential Privacy (ε-DP) that enables multi-hospital model training on sensitive medical images without 		       exposing raw patient data.",
+        body: "Built a Federated Transfer Learning framework with Differential Privacy (ε-DP) that enables multi-hospital model training on sensitive medical images without exposing raw patient data.",
       },
       {
         title: "Lightweight Edge Diagnostics",
-        body: "Achieved ~90% diagnostic accuracy on constrained clinical datasets by optimizing lightweight vision architectures (MobileNetV2) for decentralized edge nodes, 		       culminating in a peer-reviewed publication at IEEE SCEECS 2025.",
+        body: "Achieved ~90% diagnostic accuracy on constrained clinical datasets by optimizing lightweight vision architectures (MobileNetV2) for decentralized edge nodes, culminating in a peer-reviewed publication at IEEE SCEECS 2025.",
       },
     ],
-    stack: [Python, PyTorch / TensorFlow, Federated Learning (Flower), Differential Privacy (ε-DP), Transfer Learning (MobileNetV2)],
+    stack: ["Python", "PyTorch / TensorFlow", "Federated Learning (Flower)", "Differential Privacy (ε-DP)", "Transfer Learning (MobileNetV2)"],
   },
   {
     role: "Associate Consultant — Data Science & Machine Learning",
