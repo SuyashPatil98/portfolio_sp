@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.suyashpatil.me"),
   title: {
-    default: "Suyash Patil — Software Engineer · Data & AI Systems",
+    default: "Suyash Patil — Software Engineer · AI/ML Systems",
     template: "%s · Suyash Patil",
   },
   description:
