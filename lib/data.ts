@@ -24,16 +24,18 @@ export const hero = {
   subtitle:
     "I build data-intensive backend systems, ML platforms, MLOps workflows, and GenAI applications that move beyond notebooks into production-grade engineering.",
   badges: [
-    "3.5+ Years Experience",
+    "5+ Years Experience",
+    "Ex-Capgemini",
     "LeetCode 1875",
     "M.Tech Data Science",
-    "Ex-Capgemini",
+    "Published researcher"
   ],
 };
 
 export const about = {
   intro:
-    "I work where software engineering meets data systems and applied ML. Three-and-a-half years at Capgemini's enterprise data practice shaped how I think: pipelines that don't drop records, models that ship behind evaluation gates, GenAI that runs on a budget.",
+    "I bring 5+ years of experience across software engineering at Capgemini and peer-reviewed AI research to build data-intensive backends, ML platforms, MLOps workflows, and GenAI applications that move well beyond notebooks. Backed by a Master’s in Data Science, my approach is shaped by production realities: pipelines that don't drop records, models that ship behind evaluation gates, and GenAI that runs on a budget.
+",
   intersection: [
     {
       title: "Software Engineering",
@@ -103,6 +105,25 @@ export const metrics = [
 ];
 
 export const experience = [
+  {
+    role: "Teaching and Research Assistant",
+    company: "Indian Institute of Information Technology Bhopal",
+    location: "Bhopal, India",
+    period: "Aug 2024 — May 2026",
+    mode: "On-site",
+    tag: "Early Career",
+    points: [
+      {
+        title: "Privacy-Preserving Clinical AI ",
+        body: "Built a Federated Transfer Learning framework with Differential Privacy (ε-DP) that enables multi-hospital model training on sensitive medical images without 		       exposing raw patient data.",
+      },
+      {
+        title: "Lightweight Edge Diagnostics",
+        body: "Achieved ~90% diagnostic accuracy on constrained clinical datasets by optimizing lightweight vision architectures (MobileNetV2) for decentralized edge nodes, 		       culminating in a peer-reviewed publication at IEEE SCEECS 2025.",
+      },
+    ],
+    stack: [Python, PyTorch / TensorFlow, Federated Learning (Flower), Differential Privacy (ε-DP), Transfer Learning (MobileNetV2)],
+  },
   {
     role: "Associate Consultant — Data Science & Machine Learning",
     company: "Capgemini",
