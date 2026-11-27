@@ -34,7 +34,7 @@ export async function appendRow(range: string, row: (string | number)[]) {
 export async function sendNotificationEmail(subject: string, html: string) {
   const apiKey = process.env.RESEND_API_KEY;
   const to = process.env.NOTIFY_EMAIL;
-  const from = process.env.RESEND_FROM || "Portfolio <onboarding@resend.dev>";
+  const from = process.env.RESEND_FROM || "Portfolio <contact@suyashpatil.com>";
 
   if (!apiKey || !to) {
     console.warn("Skipping email — RESEND_API_KEY or NOTIFY_EMAIL missing");
