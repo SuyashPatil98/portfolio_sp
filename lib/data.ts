@@ -124,27 +124,39 @@ export const experience = [
     period: "May 2021 — Sep 2024",
     mode: "Hybrid",
     tag: "Data & ML",
-    points: [
-      {
-        title: "Distributed ingestion service",
-        body: "Built a fault-tolerant ingestion service in Python and Apache Spark on AWS EMR processing ~200 GB of compressed data at scale, with schema validation, dead-letter queues, and partitioned writes to S3.",
-      },
-      {
-        title: "Risk-scoring & detection ML pipeline",
-        body: "Built modular components spanning feature engineering, training, threshold optimization, batch inference, and evaluation — improving AUC/F1 and cutting production false negatives.",
-      },
-      {
-        title: "MLOps orchestration",
-        body: "Orchestrated Airflow workflows on AWS (S3, EC2, EMR) automating DAGs for data validation, retraining, evaluation gating, and versioned CI/CD — reducing deployment cycle by ~60%.",
-      },
-      {
-        title: "GenAI document processing",
-        body: "Engineered a GPT-4/GPT-3.5 backend for extraction and summarization of long, unstructured documents with prompt engineering, caching, and batching — cutting manual effort by 30–40%.",
-      },
-      {
-        title: "Recognition",
-        body: "Top performer for 2 consecutive quarters; promoted twice within 2 years for delivering production-grade data and ML systems.",
-      },
+    points:[
+  {
+    title: "Population health & risk stratification",
+    body: "Built patient risk-stratification and cohort segmentation models on claims and EHR data, flagging high-acuity patients earlier so care management teams could prioritize outreach.",
+  },
+  {
+    title: "Clinical ML platform scaling",
+    body: "Re-architected core clinical ML infrastructure to sustain a 50% surge in utilization, maintaining high availability across model training, serving, and patient data processing.",
+  },
+  {
+    title: "Unstructured chart abstraction",
+    body: "Eliminated manual chart-review bottlenecks for OCR-digitized medical records by building an automated extraction module generating source-grounded clinical summaries and structured data.",
+  },
+  {
+    title: "MLOps & CI/CD orchestration",
+    body: "Built automated training and deployment pipelines with Airflow and AWS CI/CD, cutting model release cycles by 60% and transitioning clinical models from manual runs to scheduled retraining.",
+  },
+  {
+    title: "Healthcare data ingestion (ETL)",
+    body: "Engineered daily PySpark pipelines on Databricks to ingest, standardize, and validate ~200 GB of multi-source healthcare data, ensuring clean inputs for downstream models.",
+  },
+  {
+    title: "AWS FinOps & reliability",
+    body: "Resolved a long-standing AWS SQS misconfiguration, eliminating $500/month ($6,000/year) in unnecessary cloud spend and clearing persistent service log bloat.",
+  },
+  {
+    title: "Clinical workflow integration & BI",
+    body: "Partnered with hospital leadership and care teams to embed model scores into care delivery workflows, building Power BI dashboards to surface patient risk and operational KPIs.",
+  },
+  {
+    title: "Recognition",
+    body: "Top performer for 2 consecutive quarters; promoted twice within 1 year for delivering high-impact risk-stratification and clinical-document automation solutions.",
+  },
     ],
     stack: [
       "Python",
@@ -477,8 +489,8 @@ export const education = [
   {
     degree: "M.Tech in Data Science",
     school: "Indian Institute of Information Technology, Bhopal",
-    period: "Aug 2024 — Apr 2026",
-    detail: "GPA 9.12 / 10 · Ongoing",
+    period: "Aug 2024 — Oct 2026",
+    detail: "GPA 9.31 / 10",
   },
   {
     degree: "B.E. in Computer Science",
