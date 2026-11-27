@@ -157,7 +157,7 @@ export default function Hero() {
               <dl className="space-y-3 font-mono text-[12px]">
                 <Row k="LOCATION" v={personal.location} />
                 <Row k="ROLE" v="SDE / ML / Data & AI" />
-                <Row k="EXPERIENCE" v="3.5+ years" />
+                <Row k="EXPERIENCE" v="5+ years" />
                 <Row k="EDUCATION" v="M.Tech, IIIT Bhopal" />
                 <Row k="STATUS" v="Open to roles" highlight />
                 <Row k="DSA" v="LeetCode 1875" />
