@@ -6,7 +6,7 @@
 export const personal = {
   name: "Suyash Pradeep Patil",
   monogram: "S.P.",
-  title: "Software Engineer — Data & AI Systems",
+  title: "Software Engineer — AI/ML Systems",
   location: "Bhopal, India",
   status: "Open to SDE, ML, Data & AI Engineering roles",
   email: "rishi.suyash01@gmail.com",
@@ -17,7 +17,7 @@ export const personal = {
   leetcode: "https://leetcode.com/u/babawick66/",
   codechef: "https://www.codechef.com/users/suyash_66",
   resumeUrl:
-    "https://drive.google.com/file/d/1SAbQsCPA5EgrHAKWzaBiZs-CIgituyRY/view?usp=sharing",
+    "https://drive.google.com/file/d/1NBq0ZcMLJVuivK0gVeAnWSa7jV2bGVeV/view?usp=sharing",
 };
 
 export const hero = {
